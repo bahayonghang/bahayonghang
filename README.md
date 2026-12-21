@@ -103,7 +103,7 @@ Daily code-agent stack: **Codex, Claude Code, ChatGPT, and Orca.**
 
 2. **Y. Li** et al., "Transformer-Based Prediction of Free Calcium Oxide in Cement Clinker with Channel-Spatial Dual-Attention Generative Adversarial Data Augmentation," *Journal of the Taiwan Institute of Chemical Engineers*, 2026. [ScienceDirect](https://doi.org/10.1016/j.jtice.2026.106871) **（中科院2区，JCR Q1，IF=6.8）**
 
-3. **Y. Li** et al., "Enhancing Cement Clinker Quality Prediction through Integrated Convolutional and Recurrent Neural Networks with Adversarial Data Augmentation," *Engineering Research Express*, 2025. [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S1568494624005465) **（中科院4区，JCR Q2，IF=1.8）**
+3. **Y. Li** et al., "Enhancing Cement Clinker Quality Prediction through Integrated Convolutional and Recurrent Neural Networks with Adversarial Data Augmentation," *Engineering Research Express*, 2025. [IOPscience](https://doi.org/10.1088/2631-8695/adc226) **（中科院4区，JCR Q2，IF=1.8）**
 
 4. **Y. Li** et al., "Collaborative optimization decision making of cement grinding process operational indicators considering dual dynamic problem," *Applied Soft Computing*, 2024. [ScienceDirect](https://doi.org/10.1016/j.asoc.2024.111772) **（中科院1区TOP，JCR Q1，IF=7.8）**
 
